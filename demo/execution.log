@@ -1,0 +1,15 @@
+{
+  "analytics": {
+    "alert": true,
+    "baseline": 40.5,
+    "z_score": 37.119
+  },
+  "hot_alarm": 1,
+  "normal_alarm": 0,
+  "samples": [
+    80,
+    85,
+    79,
+    83
+  ]
+}
